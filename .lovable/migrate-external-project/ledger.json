@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/vicky0700018/global-eco-mobility",
+  "target": "existing Lovable project",
+  "capabilities": [
+    {"capability":"code","source":"GitHub repository","outcome":"migrate into current project","status":"pending","next_action":"Copy the existing frontend and local image assets, complete the admin area, and verify the app."},
+    {"capability":"schema","source":"repository inspection","outcome":"no database schema found; frontend-only demo requested","status":"not_applicable","next_action":"Keep data in the existing browser-local demo store."},
+    {"capability":"records","source":"repository inspection","outcome":"sample records are bundled in frontend seed data; no external export found","status":"verified","next_action":"Preserve clearly marked demo records; no external records to import."},
+    {"capability":"auth_identities","source":"repository inspection","outcome":"no production identity provider found; demo-only login screens exist or are requested","status":"not_applicable","next_action":"Keep the admin demo visibly labeled as local-only, not production authentication."},
+    {"capability":"authorization","source":"repository inspection","outcome":"no server-side authorization found or requested","status":"not_applicable","next_action":"Do not present frontend demo access as production security."},
+    {"capability":"uploaded_file_bytes","source":"GitHub repository","outcome":"24 local JPEG image assets and a local SVG favicon found","status":"pending","next_action":"Copy local public assets and verify all image paths in the running app and production output."},
+    {"capability":"external_providers","source":"repository inspection","outcome":"no runtime service integrations found","status":"not_applicable","next_action":"Keep the demo independent from external services."},
+    {"capability":"public_endpoints","source":"repository inspection","outcome":"no application API endpoints found","status":"not_applicable","next_action":"No endpoint migration required."},
+    {"capability":"callbacks","source":"repository inspection","outcome":"no provider callbacks found","status":"not_applicable","next_action":"No callback migration required."},
+    {"capability":"webhooks","source":"repository inspection","outcome":"no webhooks found","status":"not_applicable","next_action":"No webhook migration required."},
+    {"capability":"schedules","source":"repository inspection","outcome":"no scheduled work found","status":"not_applicable","next_action":"No schedule migration required."},
+    {"capability":"secrets","source":"repository inspection","outcome":"no required application secret names found","status":"not_applicable","next_action":"No secret setup required."},
+    {"capability":"cutover","source":"repository inspection","outcome":"no external data provider or live service cutover found","status":"not_applicable","next_action":"Keep the current project as the target; do not create a separate project."},
+    {"capability":"verification","source":"GitHub repository","outcome":"not yet exercised in the current project","status":"pending","next_action":"Run the available tests/build checks and exercise the screenshot's admin flow and key storefront routes."}
+  ]
+}
